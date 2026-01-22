@@ -22,7 +22,7 @@ await connectCloudinary();
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://techmart-client-project.vercel.app"
+  "https://bytekart-client.vercel.app"
 ];
 
 app.post("/stripe", express.raw({ type: "application/json" }), stripeWebhooks);
